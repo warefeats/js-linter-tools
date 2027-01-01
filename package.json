@@ -12,7 +12,7 @@
     "test": "bun test"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.2.2",
+    "@biomejs/biome": "2.6.12",
     "@types/bun": "1.2.21",
     "eslint": "9.39.5",
     "eslint-10": "npm:eslint@10.17.0",
